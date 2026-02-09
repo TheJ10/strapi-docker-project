@@ -54,5 +54,10 @@ The Strapi application was successfully containerized and executed inside a Dock
 
 ---
 
+## Loom Video
+Link: https://www.loom.com/share/1f96c56956a74cb2b423879b8c373be8
+
+---
+
 ## Author
 Jaspal Gundla
