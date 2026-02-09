@@ -1,0 +1,18 @@
+# Node
+node_modules
+npm-debug.log
+
+# Strapi
+.cache
+.build
+database
+.env
+
+# Git
+.git
+.gitignore
+
+# OS / Editor
+.DS_Store
+.vscode
+.idea
